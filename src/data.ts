@@ -32,9 +32,9 @@ export const now = {
   title: 'Dashverse',
   role: 'Product Engineer',
   blurb:
-    'I build product end to end at Dashverse, where we make generative storytelling tools. Most of my time goes into Frameo, an AI video production studio for short films, micro-dramas and ads. That means the timeline editor, review workflows, and the details that make creators move fast.',
+    'I build product end to end at Dashverse, where we make generative storytelling tools. Most of my time goes into Manto, an AI video production studio for short films, micro-dramas and ads. That means the timeline editor, review workflows, and the details that make creators move fast.',
   products: [
-    { name: 'Frameo', desc: 'AI video production studio', url: 'https://frameo.ai' },
+    { name: 'Manto', desc: 'AI video production studio', url: 'https://manto.ai' },
     { name: 'Dashtoon', desc: 'AI-powered comics platform', url: 'https://dashtoon.com' },
   ],
 };
