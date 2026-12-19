@@ -66,6 +66,18 @@ export const projects: Project[] = [
     glyph: '◉',
   },
   {
+    name: 'Perch',
+    year: '2026',
+    kind: 'macOS app · Open source',
+    desc: 'A file shelf that lives in the notch. Start dragging a file and an island springs open to hold it, waits as a small count beside the notch while you switch apps or spaces, then hands the files back when you drag them out.',
+    tags: ['Swift', 'AppKit', 'Core Animation'],
+    url: 'https://github.com/mohdzaryab/perch',
+    linkLabel: 'View on GitHub',
+    media: { video: '/media/perch.mp4', poster: '/media/perch.jpg' },
+    hue: 215,
+    glyph: '⬓',
+  },
+  {
     name: 'Overlyric',
     year: '2026',
     kind: 'Open-source contributions',
